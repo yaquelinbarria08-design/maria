@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce a nuestro equipo de practicantes de informática">
+    <title>Practicantes de Informática - Equipo IT</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1><img src="https://i.etsystatic.com/10782247/c/813/646/118/180/il/93271b/3591459685/il_75x75.3591459685_lud9.jpg" alt=""></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Creaciones Yaquelin</h2>
+            <p>donde se confecciona todo a la medida</p>
+            <button class="btn-primary">más información</button>
+        </div>
+    </section>
+
+    <!-- Sección del Equipo -->
+    <section id="equipo" class="equipo">
+        <div class="container">
+            <h2 class="section-title">Mis Creaciones</h2>
+            <p class="section-subtitle">conoce y viste con las mejores atuendos tipicos de Panamá</p>
+            
+            <div class="team-grid">
+                <!-- mundillos -->
+                <article class="team-card">
+                    <div class="card-image">
+                        <div class="avatar"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>mundillos</h3>
+                        <span class="role">trencillas</span>
+                        <p>se confecciona trencillas de mundillos para polleras, blusas y camisas con hilos de buena calidad</p>
+                        <div class="skills">
+                            <span class="skill-tag">mundillos tradicionales</span>
+                            <span class="skill-tag">mundillos pepiados</span>
+                            <span class="skill-tag">fachendas</span>
+                        </div>
+                        <br>
+                    </div>
+                </article>
+
+                <!-- marcados,surcidos y calados  -->
+                <article class="team-card">
+                    <div class="card-image">
+                        <div class="avatar"><img src="https://i.pinimg.com/474x/2a/ee/7d/2aee7df716f57d2044425143ec12bab3.jpg"></div>
+                    </div>
+                    <br>
+                    <div class="card-content">
+                        <h3>Marcados,Surcidos y Calados</h3>
+                        <span class="role">se confecciona para diferentes atuendos</span>
+                        <p>Quieres lucir bonitos diseños con colores llamativos y al gusto del cliente </p>
+                        <div class="skills">
+                            <span class="skill-tag"></span>
+                            <span class="skill-tag"></span>
+                            <span class="skill-tag">Node.js</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Polleras y mas -->
+                <article class="team-card">
+                    <div class="card-image">
+                        <div class="avatar"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Polleras, camisolas y más</h3>
+                        <span class="role"></span>
+                        <p>Se confecciona polleras Montunas, y de diferentes regiones de Panamá </p>
+                        <div class="skills">
+                            <span class="skill-tag"></span>
+                            <span class="skill-tag"></span>
+                            <span class="skill-tag"></span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos -->
+    <section id="proyectos" class="proyectos">
+        <div class="container">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            
+            <div class="projects-grid">
+                <div class="project-item">
+                    <h3>Sistema de Gestión Escolar</h3>
+                    <p>Aplicación web completa para administrar estudiantes, notas y horarios</p>
+                    <span class="project-status">✅ Completado</span>
+                </div>
+                <div class="project-item">
+                    <h3>App Móvil de Inventario</h3>
+                    <p>Solución móvil para control de inventario en tiempo real</p>
+                    <span class="project-status">🔄 En progreso</span>
+                </div>
+                <div class="project-item">
+                    <h3>Dashboard Analytics</h3>
+                    <p>Panel de control con visualización de datos y estadísticas</p>
+                    <span class="project-status">📋 Planeado</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            
+  <form class="contact-form" 
+      action="https://formsubmit.co/yaquelinbarria08@gmail.com" 
+      method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="Nombre" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="Email" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="Mensaje" rows="5" required></textarea>
+    </div>
+    
+    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+</form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026  Equipo de Practicantes IT. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
